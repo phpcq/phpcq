@@ -642,21 +642,21 @@
         },
         {
             "name": "phpcq/plugin-api",
-            "version": "1.0.3",
+            "version": "1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpcq/plugin-api.git",
-                "reference": "5cdbbbcea41191533e8c2bee4a61a73d731df0bb"
+                "reference": "557934819a8daa78cbdc6f23c2d10d1486cba450"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpcq/plugin-api/zipball/5cdbbbcea41191533e8c2bee4a61a73d731df0bb",
-                "reference": "5cdbbbcea41191533e8c2bee4a61a73d731df0bb",
+                "url": "https://api.github.com/repos/phpcq/plugin-api/zipball/557934819a8daa78cbdc6f23c2d10d1486cba450",
+                "reference": "557934819a8daa78cbdc6f23c2d10d1486cba450",
                 "shasum": ""
             },
             "require": {
                 "ext-dom": "*",
-                "php": "^7.3 || ^8.0"
+                "php": "^8.1"
             },
             "require-dev": {
                 "phpcq/runner-bootstrap": "^1.0@dev"
@@ -693,7 +693,7 @@
             "description": "PHP code quality project plugin API interfaces.",
             "support": {
                 "issues": "https://github.com/phpcq/plugin-api/issues",
-                "source": "https://github.com/phpcq/plugin-api/tree/1.0.3"
+                "source": "https://github.com/phpcq/plugin-api/tree/1.1.0"
             },
             "funding": [
                 {
@@ -705,7 +705,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-03-21T08:35:42+00:00"
+            "time": "2026-12-22T15:38:48+00:00"
         },
         {
             "name": "phpcq/repository-definition",
@@ -2127,5 +2127,5 @@
         "ext-xml": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
