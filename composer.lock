@@ -778,16 +778,16 @@
         },
         {
             "name": "phpcq/schema",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpcq/schema.git",
-                "reference": "3c0ce7ec8e4399b4800b418efe9300210c253cbe"
+                "reference": "1999b7c96a5fcfdf943221641a75f8fd92e6743f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpcq/schema/zipball/3c0ce7ec8e4399b4800b418efe9300210c253cbe",
-                "reference": "3c0ce7ec8e4399b4800b418efe9300210c253cbe",
+                "url": "https://api.github.com/repos/phpcq/schema/zipball/1999b7c96a5fcfdf943221641a75f8fd92e6743f",
+                "reference": "1999b7c96a5fcfdf943221641a75f8fd92e6743f",
                 "shasum": ""
             },
             "type": "library",
@@ -817,7 +817,7 @@
             "description": "phpcq schema files",
             "support": {
                 "issues": "https://github.com/phpcq/schema/issues",
-                "source": "https://github.com/phpcq/schema/tree/1.0.0"
+                "source": "https://github.com/phpcq/schema/tree/1.1.0"
             },
             "funding": [
                 {
@@ -829,7 +829,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2021-08-17T19:02:55+00:00"
+            "time": "2026-12-22T15:15:08+00:00"
         },
         {
             "name": "psr/container",
@@ -2127,5 +2127,5 @@
         "ext-xml": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
